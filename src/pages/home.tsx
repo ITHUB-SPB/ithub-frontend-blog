@@ -1,9 +1,12 @@
+import FeaturedWorks from "../ui/featured-works/featured-works"
+import Footer from "../ui/footer/footer"
+import Header from "../ui/header/header"
 import Post from "../ui/post/post"
 
 export default function HomePage() {
     return (
         <>
-            <h1>Hi, I am John, Creative Technologist</h1>
+            <Header />
             <section>
                 <h2>Recent posts</h2>
                 <div className="row">
@@ -11,6 +14,8 @@ export default function HomePage() {
                     <Post title="Creating pixel perfect icons in Figma" date="14 May 2026" />
                 </div>
             </section>
+            <FeaturedWorks />
+            <Footer />
         </>
     )
 }

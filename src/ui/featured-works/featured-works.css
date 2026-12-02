@@ -1,0 +1,8 @@
+.featured-works {
+    margin-top: 32px;
+}
+
+.featured-works__list {
+    display: flex;
+    flex-direction: column;
+}
