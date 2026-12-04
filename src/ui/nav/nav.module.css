@@ -1,7 +1,4 @@
-.nav {
-    width: 100%;
-    padding: 27px 98px 27px 0;
-}
+.nav { width: min(100% - 40px, 1152px); margin: 0 auto; padding: 27px 0; }
 
 .list {
     display: flex;
@@ -10,7 +7,7 @@
 }
 
 .link {
-    color: black;
+    color: #000;
     font-weight: 500;
     font-size: 20px;
     cursor: pointer;
@@ -21,3 +18,5 @@
     pointer-events: none;
     cursor: default;
 }
+
+@media (max-width:700px) { .nav { width: min(100% - 36px, 856px); padding: 20px 0; } .list { gap: 24px; } .link { font-size: 18px; } }

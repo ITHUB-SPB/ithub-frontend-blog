@@ -1,0 +1,1 @@
+footer { margin-top: auto; padding: 52px 20px 54px; text-align: center; } footer .socials { display: flex; justify-content: center; gap: 35px; margin-bottom: 26px; } .social-link svg { display: block; width: 30px; height: 30px; } .social-link:hover { opacity: .65; } footer p { font-size: 14px; line-height: 1.5; }

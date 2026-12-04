@@ -1,0 +1,8 @@
+.work-card { padding: 22px 0 31px; border-bottom: 1px solid #e0e0e0; }
+.work-card__body { max-width: 680px; }
+.work-card h3 { margin-bottom: 16px; font-size: 30px; line-height: 1.25; font-weight: 700; }
+.work-card__meta { display: flex; align-items: center; gap: 26px; margin-bottom: 17px; }
+.work-card__meta span:first-child { display: inline-flex; align-items: center; height: 25px; padding: 0 10px; border-radius: 16px; background: #142850; color: #fff; font-size: 18px; font-weight: 700; line-height: 1; }
+.work-card__meta span:last-child { color: #8695a4; font-size: 20px; line-height: 1.25; }
+.work-card p { font-size: 16px; line-height: 1.5; }
+@media (max-width: 700px) { .work-card { padding: 20px 0 26px; } .work-card h3 { margin-bottom: 14px; font-size: 24px; } .work-card__meta { gap: 20px; margin-bottom: 14px; } .work-card__meta span:last-child { font-size: 16px; } }
