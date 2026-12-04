@@ -1,107 +1,26 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1152px;
-  max-width: 100%;
-  margin: 0 auto;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-}
-
-h1,
-h2,
-h3,
-p {
-  font-family: var(--heading);
-  color: #21243D;
-}
-
-h1 {
-  font-size: 44px;
-  font-weight: 700;
-  line-height: 60px;
-}
-
-h2 {
-  font-weight: 400;
-  font-size: 22px;
-  line-height: 60px;
-  margin: 0;
-}
-
-h3 {
-  font-weight: 700;
-  line-height: 100%;
-}
-
-p {
-  font-weight: 400;
-  font-size: 16px;
-  margin: 0;
-}
-
-.row {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  background-color: #EDF7FA;
-}
-
-ul {
-  list-style: none;
-  margin-block-start: 0;
-  margin-block-end: 0;
-  padding-inline-start: 0;
-}
+:root { --sans: Arial, Helvetica, sans-serif; color: #21243d; background: #fff; font-family: var(--sans); font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+#root { width: 1152px; max-width: 100%; min-height: 100vh; margin: 0 auto; display: flex; flex-direction: column; }
+.page { width: 100%; max-width: 900px; margin: 0 auto; padding: 50px 20px 0; flex: 1; }
+h1, h2, h3, p { color: #21243d; }
+h1 { margin: 0; font-size: 44px; line-height: 1.36; }
+h2 { margin: 0; font-size: 22px; font-weight: 400; line-height: 1.4; }
+h3 { margin: 0; }
+p { margin: 0; font-size: 16px; line-height: 1.5; }
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 45px; padding: 40px 0 70px; }
+.hero > div { max-width: 520px; }
+.hero p { margin-top: 28px; max-width: 500px; }
+.hero img { width: 243px; height: 243px; object-fit: contain; }
+.resume { margin-top: 32px; border: 0; border-radius: 2px; padding: 10px 20px; background: #ff6464; color: white; font: 700 18px var(--sans); cursor: pointer; }
+.posts { width: min(100vw, 1152px); margin-left: calc((100% - min(100vw, 1152px)) / 2); padding: 25px max(20px, calc((min(100vw, 1152px) - 860px) / 2)) 32px; background: #edf7fa; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.section-heading a, .section-heading button { border: 0; background: none; color: #00a8cc; font: 16px var(--sans); cursor: pointer; text-decoration: none; }
+.post-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.post-grid .post { border-radius: 4px; }
+.featured { padding-top: 30px; }
+.featured .section-heading { margin-bottom: 25px; }
+.work-list { display: grid; gap: 30px; }
+.works-page > h1 { margin-bottom: 45px; }
+.works-page .footer { padding-top: 95px; }
+@media (max-width: 650px) { .page { padding-top: 20px; } h1 { font-size: 34px; } .hero { flex-direction: column-reverse; align-items: flex-start; padding: 25px 0 55px; } .hero img { align-self: center; width: 180px; height: 180px; } .post-grid { grid-template-columns: 1fr; } }
